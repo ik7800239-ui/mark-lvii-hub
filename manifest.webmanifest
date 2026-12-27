@@ -1,0 +1,15 @@
+{
+  "name": "MARK-LVII AI Assistant Hub",
+  "short_name": "MARK-LVII",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#070b12",
+  "theme_color": "#7c9cf8",
+  "icons": [
+    {
+      "src": "assets/jarvis-icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

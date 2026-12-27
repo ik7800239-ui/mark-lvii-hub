@@ -1,0 +1,6 @@
+# MARK-LVII Official Hub — Clean Family-Safe Ads Declaration (Zero 18+ / Zero Popunder)
+# Monetag Site ID: 3621753 (mark-lvii-hub.vercel.app)
+# Vignette Banners: 12492295, 12492685, 12492686
+# In-Page Push Banners: 12492303, 12492687, 12492689, 12492725
+# Direct Links: 12492518, 12492690 | Push SW: 12491980
+monetag.com, 3621753, DIRECT

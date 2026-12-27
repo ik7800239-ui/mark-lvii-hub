@@ -1,0 +1,32 @@
+[
+  {
+    "file": "mark-lvii_5.7.0_all.deb",
+    "bytes": 2131320,
+    "mb": 2.03,
+    "sha256": "a814aa4b9ef905d42e634e90ae7e5f3019136bf946c10c87a9405677efc0eac3"
+  },
+  {
+    "file": "Mark-LVII-5.7.0-Setup-Windows-x64.exe",
+    "bytes": 2320764,
+    "mb": 2.21,
+    "sha256": "ecb4a8dcaf0dbc071eb1f41aeef5b5d3292b3bee1aa363ce49311b8a12d871af"
+  },
+  {
+    "file": "Mark-LVII-5.7.0-Linux-Portable.tar.gz",
+    "bytes": 2770434,
+    "mb": 2.64,
+    "sha256": "13a6e6b657b83d388221d071273ca7838e54ab79fa24f15a274101f1f4d77133"
+  },
+  {
+    "file": "Mark-LVII-5.7.0-macOS-Portable.tar.gz",
+    "bytes": 2770478,
+    "mb": 2.64,
+    "sha256": "7b7836e3b9fa85298c7ab93b8f30e33c2ca84dd757c8b765a6e8f4733a9be2d6"
+  },
+  {
+    "file": "Mark-LVII-5.7.0-Windows-Portable.zip",
+    "bytes": 3065921,
+    "mb": 2.92,
+    "sha256": "41e157a61a1000a3eaa8d21e7b26d1be9e4a37d57154d5faadc6af411725ed8f"
+  }
+]
